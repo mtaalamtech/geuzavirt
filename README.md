@@ -4,6 +4,14 @@
 
 **Move running Windows and Linux machines, VMware VMs and Proxmox VMs to Proxmox VE or VMware ESXi, with a few clicks and no downtime while the copy runs.**
 
+[![Latest release](https://img.shields.io/github/v/release/mtaalamtech/geuzavirt?label=latest)](https://github.com/mtaalamtech/geuzavirt/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mtaalamtech/geuzavirt/total?label=downloads)](https://github.com/mtaalamtech/geuzavirt/releases)
+[![License: GPLv3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
+![Platform: Windows 10 | 11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6.svg)
+![Targets: Proxmox VE | VMware ESXi](https://img.shields.io/badge/targets-Proxmox%20VE%20%7C%20VMware%20ESXi-E57000.svg)
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows)](https://github.com/mtaalamtech/geuzavirt/releases/latest)
+
 ![Sources, GeuzaVirt and destinations](docs/images/how-it-works.png)
 
 *Geuza* is Swahili for "turn" or "convert". GeuzaVirt is a Windows desktop app by
@@ -64,8 +72,15 @@ See [`app/USER-GUIDE.txt`](app/USER-GUIDE.txt) for the full guide.
 
 ## Download
 
-Ready-to-run builds are on the [Releases](../../releases) page. Unzip and run `GeuzaVirt.exe`;
-nothing needs installing on the converter PC.
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows)](https://github.com/mtaalamtech/geuzavirt/releases/latest)
+
+| Platform | Download | How to run |
+|---|---|---|
+| Windows 10 / 11 (x64) with .NET Framework 4.x | `GeuzaVirt-x.y.z.zip` from the [latest release](https://github.com/mtaalamtech/geuzavirt/releases/latest) | Unzip and run `GeuzaVirt.exe`. Nothing needs installing on the converter PC. |
+
+The machines you convert don't need to run Windows: the app reaches Linux sources and the Proxmox
+and ESXi hosts over SSH and the vSphere API. Older versions are on the
+[Releases](https://github.com/mtaalamtech/geuzavirt/releases) page.
 
 The binaries are not code-signed yet, so Windows SmartScreen may warn on the first start
 ("More info" > "Run anyway").
